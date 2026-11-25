@@ -1,51 +1,34 @@
-# Home
+# ClaudeOS wiki
 
-Audience: both. Covers: what ClaudeOS is and a map of the wiki.
+ClaudeOS is a home screen for your desk, powered by Claude Code.
 
-Status: stub
+## What I want to do
 
-## For people
+| Task | Section |
+| --- | --- |
+| Set up the PC hub | [Get started](Get-started/Set-up-the-PC-hub) |
+| Set up the tablet | [Get started](Get-started/Set-up-the-tablet) |
+| Cast to a Nest Hub or Chromecast | [Get started](Get-started/Cast-to-a-Nest-Hub-or-Chromecast) |
+| Learn the screens and apps | [Use ClaudeOS](Use-ClaudeOS/Screens/Home-screen) |
+| Understand how it works | [Understand how it works](Understand-how-it-works/Architecture) |
+| Keep the tablet and hub secure | [Keep it secure](Keep-it-secure/Trust-model-and-PINs) |
+| Build or change ClaudeOS | [Build and change ClaudeOS](Build-and-change-ClaudeOS/App-anatomy) |
+| Open a pull request | [Contribute](Contribute/Branches,-commits-and-PRs) |
+| Fix a problem or look up a term | [Reference and help](Reference-and-help/Troubleshooting) |
 
-- [Get started](Get-started)
-- [Setup guide](Setup-guide)
-- [Apps](Apps)
-  - [Browser](Apps/Browser)
-  - [Calendar](Apps/Calendar)
-  - [Camera](Apps/Camera)
-  - [Claude](Apps/Claude)
-  - [Clock](Apps/Clock)
-  - [Home Assistant](Apps/Home-Assistant)
-  - [Lists](Apps/Lists)
-  - [News](Apps/News)
-  - [Photos](Apps/Photos)
-  - [Radio](Apps/Radio)
-  - [Recipes](Apps/Recipes)
-  - [Routines](Apps/Routines)
-  - [Settings](Apps/Settings)
-  - [Weather](Apps/Weather)
-- [Screens](Screens)
-  - [Home screen](Screens/Home-screen)
-  - [Lock screen](Screens/Lock-screen)
-  - [App switcher](Screens/App-switcher)
-  - [Voice](Screens/Voice)
-- [Security](Security)
-- [Contributing](Contributing)
-- [Troubleshooting](Troubleshooting)
-- [FAQ](FAQ)
+## Sections
 
-## For AI and developers
+- [Get started](Get-started/Set-up-the-PC-hub)
+- [Use ClaudeOS](Use-ClaudeOS/Screens/Home-screen)
+- [Understand how it works](Understand-how-it-works/Architecture)
+- [Keep it secure](Keep-it-secure/Trust-model-and-PINs)
+- [Build and change ClaudeOS](Build-and-change-ClaudeOS/App-anatomy)
+- [Contribute](Contribute/Branches,-commits-and-PRs)
+- [Reference and help](Reference-and-help/Server-routes)
 
-- [How it works](How-it-works)
-- [Server routes](Server-routes)
-- [The bridge](The-bridge)
-- [App anatomy](App-anatomy)
-- [Visual style](Visual-style)
-- [Fix flow](Fix-flow)
-- [Review flow](Review-flow)
-- [Labels and statuses](Labels-and-statuses)
-- [CI and checks](CI-and-checks)
-- [PIN and security model](PIN-and-security-model)
-- [Release process](Release-process)
-- [Specs index](Specs-index)
-- [Wiki rules](Wiki-rules)
-- [Glossary](Glossary)
+## Next steps
+
+- [Set up the PC hub](Get-started/Set-up-the-PC-hub): Start the hub first, because the tablet pairs with it.
+- [Branches, commits and PRs](Contribute/Branches,-commits-and-PRs): Read the PR rules before you change the repo.
+
+Source of truth: `README.md`
